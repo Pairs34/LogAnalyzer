@@ -1,0 +1,53 @@
+MIT License with Commons Clause
+
+Copyright (c) 2025 LogAnalyzer Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, and distribute copies of the Software,
+and to permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. COMMONS CLAUSE RESTRICTION:
+   The Software and any derivative works thereof may NOT be sold, licensed,
+   or otherwise commercialized for a fee. This includes but is not limited to:
+   
+   a) Selling the Software or any modified version of it
+   b) Offering the Software as a paid service (SaaS)
+   c) Bundling the Software with other products for commercial sale
+   d) Charging fees for support, maintenance, or hosting of the Software
+   
+   For purposes of this clause, "commercialize" means to sell, lease, license,
+   or otherwise make available for a fee or other commercial consideration.
+
+3. DISTRIBUTION RESTRICTION:
+   Redistribution of the Software, with or without modification, is permitted
+   only under the following conditions:
+   
+   a) This license and all notices must be retained
+   b) The redistribution must be free of charge
+   c) Attribution to the original project must be clearly visible
+   d) Any modifications must be clearly documented
+
+4. ATTRIBUTION REQUIREMENT:
+   All copies or substantial portions of the Software must include:
+   
+   a) A link to the original repository
+   b) Credit to the original authors
+   c) A copy of this license
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+For commercial licensing inquiries, please contact the project maintainers.

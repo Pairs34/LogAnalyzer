@@ -1,0 +1,40 @@
+# Dependencies
+/codeigniter/vendor/
+/collector/__pycache__/
+/collector/**/__pycache__/
+*.pyc
+
+# Environment files
+.env
+!.env.example
+/codeigniter/.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/codeigniter/writable/logs/*
+!/codeigniter/writable/logs/index.html
+/codeigniter/writable/cache/*
+!/codeigniter/writable/cache/index.html
+/codeigniter/writable/session/*
+!/codeigniter/writable/session/index.html
+
+# Docker volumes (local data)
+/clickhouse/data/
+/clickhouse/logs/
+
+# Build artifacts
+*.tar
+*.gz
+
+# Test coverage
+/codeigniter/writable/debugbar/
